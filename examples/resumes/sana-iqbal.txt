@@ -1,0 +1,18 @@
+Sana Iqbal
+Rawalpindi | sana.iqbal@example.com
+
+Fresh graduate looking for a backend role.
+
+PROJECTS
+Final Year Project: Clinic booking system (2025 - 2026)
+- Django backend with PostgreSQL, REST APIs for a Flutter app
+- Dockerized and deployed on a DigitalOcean droplet
+
+Internship: Python Intern, DataSoft, Jun 2025 - Aug 2025
+- Wrote data cleaning scripts with Pandas, unit tests with pytest
+
+EDUCATION
+BS Information Technology, PAF-IAST, 2022 - 2026, CGPA 3.4
+
+SKILLS
+Python, Django, PostgreSQL, SQL, Docker, Git, Pandas, Flutter, Communication, Teamwork

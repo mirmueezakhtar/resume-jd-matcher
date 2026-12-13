@@ -1,0 +1,15 @@
+Zainab Malik
+Lahore - zainab.malik@example.com
+
+Python developer with a fintech background.
+
+EXPERIENCE
+Python Developer, SwiftPay - 09/2021 - present
+- Payments backend in Django, REST APIs, PostgreSQL
+- Wrote unit tests (pytest), set up GitHub Actions CI/CD and Docker images
+- Celery workers for settlement jobs
+
+EDUCATION
+BS Computer Science, UET Lahore, 2017 - 2021
+
+Skills: Python, Django, REST APIs, PostgreSQL, Docker, GitHub Actions, Celery, Git, English (fluent)

@@ -1,0 +1,23 @@
+Backend Engineer (Python) - Fintech, Lahore (Hybrid)
+
+About the role
+We are building payment and wallet services used by small shops across Pakistan.
+You will design APIs, work with our data team and keep services reliable.
+
+Requirements
+- 3+ years of experience building backend services in Python
+- Strong with Django or FastAPI and REST APIs
+- PostgreSQL, SQL and database design
+- Docker and CI/CD (GitHub Actions or GitLab CI)
+- Git, unit testing with pytest
+- Good written communication in English
+
+Nice to have
+- Redis and Celery
+- AWS (EC2, S3, Lambda)
+- Kubernetes
+- Experience in fintech or payments, JazzCash/Easypaisa integration is a plus
+- Knowledge of OWASP Top 10 and secure coding
+
+Benefits
+Health insurance, fuel allowance, annual bonus.

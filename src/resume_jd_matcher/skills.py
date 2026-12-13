@@ -20,6 +20,31 @@ def _pattern(term: str) -> str:
     return rf"(?<![{_EDGE}]){body}(?![{_EDGE}])"
 
 
+# Having the child skill proves the parent: GitHub Actions means you've done CI/CD.
+IMPLIES = {
+    "GitHub Actions": ["CI/CD", "Git"], "GitLab CI": ["CI/CD", "Git"], "Jenkins": ["CI/CD"], "CircleCI": ["CI/CD"],
+    "Travis CI": ["CI/CD"], "Azure DevOps": ["CI/CD"], "Argo CD": ["CI/CD", "GitOps"],
+    "pytest": ["Unit testing"], "JUnit": ["Unit testing"], "Jest": ["Unit testing"], "unittest": ["Unit testing"],
+    "Mocha": ["Unit testing"], "Vitest": ["Unit testing"], "TestNG": ["Unit testing"],
+    "PostgreSQL": ["SQL"], "MySQL": ["SQL"], "Microsoft SQL Server": ["SQL"], "Oracle Database": ["SQL"],
+    "MariaDB": ["SQL"], "SQLite": ["SQL"], "T-SQL": ["SQL"], "PL/SQL": ["SQL"],
+    "AWS EC2": ["Amazon Web Services"], "AWS S3": ["Amazon Web Services"], "AWS Lambda": ["Amazon Web Services"],
+    "AWS RDS": ["Amazon Web Services"], "AWS EKS": ["Amazon Web Services", "Kubernetes"], "AWS ECS": ["Amazon Web Services"],
+    "Azure Functions": ["Microsoft Azure"], "Azure Kubernetes Service": ["Microsoft Azure", "Kubernetes"],
+    "Google Kubernetes Engine": ["Google Cloud Platform", "Kubernetes"],
+    "Django": ["Python"], "Flask": ["Python"], "FastAPI": ["Python", "REST APIs"], "Pandas": ["Python"],
+    "Spring Boot": ["Java", "Spring Framework"], "Express.js": ["Node.js"], "NestJS": ["Node.js", "TypeScript"],
+    "Next.js": ["React"], "React Native": ["React"], "Laravel": ["PHP"], "Ruby on Rails": ["Ruby"],
+    "Docker Compose": ["Docker"], "Helm": ["Kubernetes"], "Power BI": ["Data visualization"],
+    "Tableau": ["Data visualization"], "PyTorch": ["Deep learning"], "TensorFlow": ["Deep learning"],
+    "Keras": ["Deep learning"], "scikit-learn": ["Machine learning"], "Wazuh": ["SIEM"], "Splunk": ["SIEM"],
+    "Microsoft Sentinel": ["SIEM"], "IBM QRadar": ["SIEM"], "Burp Suite": ["Web application security"],
+}
+
+# Soft skills and spoken languages are hard to prove from a resume, so they count less.
+LOW_WEIGHT_CATEGORIES = {"Soft skills": 0.4, "Spoken languages": 0.4, "Office and productivity": 0.7}
+
+
 @dataclass(frozen=True)
 class Skill:
     name: str
@@ -76,6 +101,22 @@ class Taxonomy:
     def __len__(self) -> int:
         return len(self.skills)
 
+    def spans(self, text: str) -> list[tuple[int, int, str]]:
+        """Matches with positions, used to read "A or B" in job descriptions."""
+        out = []
+        if self._ci_re:
+            out += [(m.start(), m.end(), self._ci[_key(m.group(0))]) for m in self._ci_re.finditer(text)
+                    if _key(m.group(0)) in self._ci]
+        if self._cs_re:
+            cs_keys = {_key(k): v for k, v in self._cs.items()}
+            for m in self._cs_re.finditer(text):
+                if any(m.start() < e and s < m.end() for s, e, _ in out):
+                    continue
+                name = self._cs.get(m.group(0)) or cs_keys.get(_key(m.group(0)))
+                if name:
+                    out.append((m.start(), m.end(), name))
+        return sorted(out)
+
     def find(self, text: str) -> dict[str, int]:
         """Return {canonical skill: number of mentions}."""
         found: dict[str, int] = {}
@@ -96,6 +137,13 @@ class Taxonomy:
                 name = self._cs.get(m.group(0)) or cs_keys.get(_key(m.group(0)))
                 if name:
                     found[name] = found.get(name, 0) + 1
+        return found
+
+    def find_with_implied(self, text: str) -> dict[str, int]:
+        found = self.find(text)
+        for skill in list(found):
+            for parent in IMPLIES.get(skill, []):
+                found.setdefault(parent, 0)
         return found
 
     def category(self, name: str) -> str:

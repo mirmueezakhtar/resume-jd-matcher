@@ -1,0 +1,14 @@
+Usman Tariq - Data Analyst
+Faisalabad | usman.t@example.com
+
+EXPERIENCE
+Data Analyst, AgriMart, 2021 - Present
+- Power BI dashboards and Excel reports for sales teams
+- SQL queries on MySQL, Python with Pandas for monthly analysis
+- Presented insights to management
+
+EDUCATION
+BS Statistics, University of Agriculture Faisalabad, 2016 - 2020
+
+SKILLS
+SQL, Power BI, Microsoft Excel, Python, Pandas, Tableau, Statistics, Communication

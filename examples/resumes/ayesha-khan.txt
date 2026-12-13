@@ -1,0 +1,22 @@
+AYESHA KHAN
+Lahore | ayesha.k@example.com | github.com/ayesha-dev
+
+SUMMARY
+Backend developer with 4 years of experience building payment APIs in Python.
+
+EXPERIENCE
+Senior Software Engineer, PayLink (fintech) - Jan 2023 - Present
+- Built REST APIs with FastAPI and Django REST Framework serving 2M requests a day
+- Designed PostgreSQL schemas, wrote SQL migrations and tuned slow queries
+- Moved deployments to Docker and GitHub Actions, cut release time from 2 hours to 15 minutes
+- Background jobs with Celery and Redis; wallet integration with JazzCash and Easypaisa
+
+Software Engineer, CodeNest - Aug 2020 - Dec 2022
+- Django web apps for retail clients, unit testing with pytest, code reviews in Git
+- Deployed on AWS EC2 and S3
+
+EDUCATION
+BS Computer Science, FAST NUCES Lahore, 2016 - 2020
+
+SKILLS
+Python, Django, FastAPI, PostgreSQL, Redis, Celery, Docker, GitHub Actions, AWS, Linux, Git, pytest

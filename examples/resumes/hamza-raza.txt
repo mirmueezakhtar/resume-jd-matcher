@@ -1,0 +1,19 @@
+HAMZA RAZA
+Islamabad | hamza.raza@example.com
+
+Backend engineer, 6 years of experience with Python and Java microservices.
+
+EXPERIENCE
+Lead Backend Engineer - CloudKart, Mar 2021 to Present
+- Microservices in Python (FastAPI) and Java (Spring Boot)
+- PostgreSQL and Redis, Kafka for events
+- Kubernetes on AWS EKS, Terraform, Docker, GitLab CI
+- Security reviews based on OWASP Top 10
+
+Software Engineer - Systems Ltd, Jul 2018 to Feb 2021
+- Django REST APIs for a banking client, pytest test suites, SQL Server and PostgreSQL
+
+EDUCATION
+BS Computer Science, COMSATS Islamabad, 2014 - 2018
+
+SKILLS: Python, Java, FastAPI, Django, Spring Boot, PostgreSQL, Redis, Kafka, Docker, Kubernetes, AWS, Terraform, Git, CI/CD
