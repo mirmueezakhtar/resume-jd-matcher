@@ -10,7 +10,7 @@ It runs locally. No resumes are uploaded anywhere, and no API keys are needed.
 
 ## Why I made it
 
-During my internship I saw how first-round screening works when 150 CVs arrive for one post: someone opens each PDF and searches for keywords by hand. Plain keyword search misses a lot ("k8s" vs "Kubernetes", "ReactJS" vs "React", "GitHub Actions" without the word "CI/CD") and gets fooled by others ("Spring 2025 semester" is not the Spring framework, "I excel at" is not Microsoft Excel). I wanted a small tool that handles those cases, explains every score, and leaves the final decision to a person.
+When one job post gets 150 CVs, first-round screening often means someone opening each PDF and searching for keywords by hand. Plain keyword search misses a lot ("k8s" vs "Kubernetes", "ReactJS" vs "React", "GitHub Actions" without the word "CI/CD") and gets fooled by others ("Spring 2025 semester" is not the Spring framework, "I excel at" is not Microsoft Excel). I wanted a small tool that handles those cases, explains every score, and leaves the final decision to a person.
 
 ## Install
 
