@@ -1,0 +1,1188 @@
+# Skills taxonomy used by resume-jd-matcher.
+# Format:  Canonical name | synonym, synonym, ...
+# A "# Category" line starts a new category. Names ending in "!" are matched
+# case-sensitively as whole words (for short names like R, Go, C).
+# Add your own lines freely, or pass --skills my_skills.txt.
+
+# Programming languages
+Python | python3, py
+Java | core java, java se, java ee, j2ee
+JavaScript | js, ecmascript, es6, es2015
+TypeScript
+C! | c language, ansi c, c programming
+C++ | cpp, c plus plus
+C# | csharp, c sharp
+Go! | golang
+Rust
+Ruby
+PHP | php7, php8
+Kotlin
+Swift!
+Objective-C | objective c, objc
+Scala
+R! | r language, r programming, rstudio
+MATLAB
+Julia!
+Perl
+Lua
+Dart
+Haskell
+Elixir
+Erlang
+Clojure
+F# | fsharp
+Visual Basic | vb, vb.net, vba
+Assembly | assembly language, x86 assembly, asm
+Bash | shell scripting, bash scripting, shell script
+PowerShell
+SQL | structured query language
+PL/SQL | plsql
+T-SQL | tsql, transact-sql
+Groovy
+COBOL
+Fortran
+Solidity
+Zig
+OCaml
+Prolog
+Lisp
+Delphi | object pascal
+Apex!
+ABAP
+VHDL
+Verilog | systemverilog
+GraphQL
+HTML | html5
+CSS | css3
+Sass | scss
+Less!
+LaTeX
+Markdown
+YAML
+JSON
+XML
+Regex | regular expressions, regexp
+WebAssembly | wasm
+CUDA
+OpenCL
+Arduino language | arduino programming
+Pascal
+
+# Frontend
+React | react.js, reactjs
+Angular | angularjs, angular.js
+Vue.js | vue, vuejs, vue 3
+Svelte | sveltekit
+Next.js | nextjs
+Nuxt.js | nuxt, nuxtjs
+Remix!
+Gatsby
+Astro!
+jQuery
+Redux | redux toolkit
+Zustand
+MobX
+React Query | tanstack query
+RxJS
+Tailwind CSS | tailwind, tailwindcss
+Bootstrap
+Material UI | mui, material-ui
+Chakra UI
+Ant Design | antd
+Styled Components | styled-components
+Emotion!
+Webpack
+Vite
+Babel
+ESLint
+Prettier
+Storybook
+Three.js | threejs
+D3.js | d3
+Chart.js
+Web Components
+Progressive Web Apps | PWA!, progressive web app
+Service Workers | service worker
+Responsive Design | responsive web design, mobile-first design
+Accessibility | a11y, wcag, web accessibility
+Single Page Applications | SPA!
+Server-Side Rendering | SSR!
+Web Performance | core web vitals, lighthouse
+Figma to code
+DOM manipulation | dom
+Browser DevTools | chrome devtools
+Ionic
+Electron
+Tauri
+HTMX
+Alpine.js
+Ember.js | ember
+Backbone.js
+Lit!
+Qwik
+SolidJS
+
+# Backend
+Node.js | node, nodejs
+Express.js | expressjs
+NestJS | nest.js
+Fastify
+Koa
+Django | django rest framework, drf
+Flask
+FastAPI
+Spring Framework | spring mvc, spring core
+Spring Boot | springboot
+Hibernate
+Laravel
+Symfony
+CodeIgniter
+Ruby on Rails | Rails!, ror
+ASP.NET | asp.net core, asp.net mvc
+.NET | dotnet, .net core, .net framework
+Entity Framework | ef core
+Gin!
+Echo!
+Fiber!
+Actix
+Phoenix
+Deno
+Bun!
+REST APIs | rest, restful, restful api, rest api
+gRPC
+WebSockets | websocket, socket.io
+Microservices | microservice architecture
+Serverless | serverless architecture
+Event-Driven Architecture | event driven
+Message Queues | message queue
+RabbitMQ
+Apache Kafka | kafka
+ActiveMQ
+NATS
+Celery
+Redis
+Memcached
+Nginx
+Apache HTTP Server | apache httpd, apache web server
+API Gateway
+OAuth | oauth2, oauth 2.0
+OpenID Connect | oidc
+JWT | json web token, json web tokens
+OpenAPI | swagger
+Postman
+Caching
+Rate limiting
+Background jobs
+Domain-Driven Design | DDD!
+Clean Architecture
+MVC | model view controller
+SOAP
+Strapi
+Supabase
+Firebase
+Appwrite
+Keycloak
+Auth0
+
+# Mobile
+Android | android development, android sdk
+iOS | ios development
+Flutter
+React Native
+Jetpack Compose
+SwiftUI
+UIKit
+Xamarin
+.NET MAUI | maui
+Kotlin Multiplatform | kmp
+Android Studio
+Xcode
+Room database | room
+Core Data
+Retrofit
+Firebase Cloud Messaging | fcm, push notifications
+App Store deployment | app store connect
+Google Play Console | play store
+Mobile UI design
+Expo
+Capacitor
+Cordova | phonegap
+
+# Databases
+PostgreSQL | postgres, psql
+MySQL
+MariaDB
+SQLite
+Oracle Database | oracle db, oracle
+Microsoft SQL Server | sql server, mssql
+MongoDB | mongo
+Cassandra | apache cassandra
+DynamoDB
+Couchbase
+CouchDB
+Neo4j
+Elasticsearch | elastic search
+OpenSearch
+Solr | apache solr
+InfluxDB
+TimescaleDB
+ClickHouse
+Snowflake
+Amazon Redshift | redshift
+Google BigQuery | bigquery
+Azure Cosmos DB | cosmos db, cosmosdb
+Firestore
+HBase
+Apache Hive | Hive!
+Presto | trino
+Database design | data modeling, data modelling
+Normalization | database normalization
+Indexing | database indexing
+Query optimization | query tuning, sql tuning
+Stored procedures
+Database administration | dba
+Replication | database replication
+Sharding
+ACID transactions | acid
+ORM | object relational mapping
+Prisma
+Sequelize
+TypeORM
+SQLAlchemy
+Mongoose
+Liquibase
+Flyway
+pgvector
+Pinecone
+Weaviate
+Milvus
+Qdrant
+ChromaDB | chroma
+FAISS
+
+# Cloud and DevOps
+Amazon Web Services | aws
+Microsoft Azure | azure
+Google Cloud Platform | gcp, google cloud
+AWS EC2 | ec2
+AWS S3 | s3
+AWS Lambda | Lambda!
+AWS RDS | rds
+AWS ECS | ecs
+AWS EKS | eks
+AWS CloudFormation | cloudformation
+AWS IAM | IAM!
+AWS CloudWatch | cloudwatch
+AWS SQS | sqs
+AWS SNS | sns
+AWS VPC | vpc
+AWS Route 53 | route 53, route53
+AWS CloudFront | cloudfront
+Azure DevOps | azure pipelines
+Azure Functions
+Azure Active Directory | azure ad, entra id, microsoft entra
+Azure Kubernetes Service | aks
+Google Kubernetes Engine | gke
+Google Cloud Run | cloud run
+Google Cloud Functions | cloud functions
+DigitalOcean
+Heroku
+Vercel
+Netlify
+Cloudflare | cloudflare workers
+Linode | akamai cloud
+Oracle Cloud | oci
+Docker | containerization, containers
+Docker Compose | docker-compose
+Kubernetes | k8s
+Helm
+OpenShift
+Podman
+Terraform
+Pulumi
+Ansible
+Chef!
+Puppet!
+SaltStack
+Vagrant
+Packer
+CI/CD | CI CD!, continuous integration, continuous delivery, continuous deployment
+Jenkins
+GitHub Actions
+GitLab CI | gitlab ci/cd
+CircleCI
+Travis CI
+Argo CD | argocd
+Flux! | fluxcd
+Spinnaker
+Git
+GitHub
+GitLab
+Bitbucket
+SVN | subversion
+Linux | linux administration
+Ubuntu
+CentOS
+Red Hat Enterprise Linux | rhel, red hat
+Debian
+Windows Server
+macOS
+Unix
+Systemd
+Cron | crontab
+Prometheus
+Grafana
+Datadog
+New Relic
+Splunk
+ELK Stack | elk, elastic stack
+Logstash
+Kibana
+Fluentd
+Loki
+Jaeger
+OpenTelemetry
+Nagios
+Zabbix
+PagerDuty
+Site Reliability Engineering | SRE!
+Infrastructure as Code | iac
+GitOps
+DevSecOps
+Load balancing | load balancer
+Auto scaling | autoscaling
+High availability
+Disaster recovery
+Monitoring and alerting | observability
+Service mesh | istio, linkerd
+Consul
+Vault! | hashicorp vault
+Nexus | sonatype nexus
+Artifactory | jfrog
+SonarQube
+Maven
+Gradle
+npm
+Yarn
+pnpm
+Make! | makefile
+CMake
+Bazel
+Virtualization | vmware, virtual machines
+Hyper-V
+Proxmox
+KVM
+Cloud cost optimization | finops
+Multi-cloud
+Hybrid cloud
+
+# Data and analytics
+Data analysis | data analytics, analyzing data
+Data visualization | data viz
+Business intelligence | BI!
+Power BI | powerbi
+Tableau
+Looker
+Looker Studio | google data studio, data studio
+Qlik | qlikview, qlik sense
+Metabase
+Apache Superset | superset
+Microsoft Excel | Excel!, ms excel
+Advanced Excel | pivot tables, vlookup, xlookup, power query
+Google Sheets
+Pandas
+NumPy
+SciPy
+Polars
+Matplotlib
+Seaborn
+Plotly
+Jupyter | jupyter notebook, jupyterlab
+Apache Spark | spark, pyspark
+Hadoop | hdfs, mapreduce
+Apache Airflow | airflow
+Apache Flink | flink
+Apache Beam | Beam!
+dbt | data build tool
+Databricks
+Azure Data Factory | adf
+AWS Glue | Glue!
+Informatica
+Talend
+SSIS
+ETL | etl pipelines, extract transform load
+ELT
+Data warehousing | data warehouse, dwh
+Data lakes | data lake, lakehouse
+Data engineering
+Data pipelines | data pipeline
+Data cleaning | data cleansing, data wrangling
+Data governance
+Data quality
+Master data management
+Statistics | statistical analysis
+Hypothesis testing | a/b testing, ab testing
+Regression analysis | regression
+Time series analysis | time series, forecasting
+Econometrics
+SPSS
+SAS
+Stata
+Google Analytics | ga4
+Mixpanel
+Amplitude
+Segment!
+Web analytics
+Dashboarding | dashboards
+KPI reporting | KPI!, KPIs!
+Big data
+Data mining
+Survey design
+
+# Machine learning and AI
+Machine learning | ML!
+Deep learning
+Artificial intelligence | AI!
+Natural language processing | NLP!
+Computer vision
+Generative AI | GenAI!, gen ai
+Large language models | LLM!, LLMs!
+Prompt engineering
+Retrieval-augmented generation | RAG!
+Fine-tuning | finetuning, fine tuning
+LoRA | qlora
+RLHF
+AI agents | llm agents, agentic ai
+Model Context Protocol | MCP!
+LangChain
+LlamaIndex
+Hugging Face | huggingface, hugging face transformers, transformers library
+OpenAI API | openai, gpt-4, chatgpt api
+Anthropic API | claude api
+Ollama
+vLLM
+Embeddings | vector embeddings, text embeddings
+Vector databases | vector database, vector db
+Semantic search
+TensorFlow
+Keras
+PyTorch | torch
+JAX
+scikit-learn | sklearn, scikit learn
+XGBoost
+LightGBM
+CatBoost
+OpenCV
+spaCy
+NLTK
+Gensim
+YOLO
+Stable Diffusion
+Diffusion models
+Transformers | transformer models, attention mechanism
+BERT
+GPT
+Convolutional neural networks | CNN!, cnns
+Recurrent neural networks | RNN!, rnns, LSTM!, GRU!
+Graph neural networks | GNN!
+Reinforcement learning
+Supervised learning
+Unsupervised learning | clustering
+Classification
+Recommendation systems | recommender systems, recommendation engine
+Anomaly detection
+Feature engineering
+Model evaluation | cross-validation, cross validation
+Hyperparameter tuning | hyperparameter optimization
+MLOps
+MLflow
+Kubeflow
+Weights & Biases | wandb
+DVC
+Model deployment | model serving
+ONNX
+TensorRT
+Edge AI | tinyml
+Speech recognition | ASR!, speech to text
+Text to speech | TTS!
+OCR | optical character recognition, tesseract
+Image segmentation
+Object detection
+Sentiment analysis
+Named entity recognition | NER!
+Text classification
+Topic modeling | LDA!
+Information retrieval | bm25, tf-idf
+Chatbots | chatbot, conversational ai
+Rasa
+Dialogflow
+AWS SageMaker | sagemaker
+Azure Machine Learning | azure ml
+Vertex AI
+AI ethics | responsible ai
+Explainable AI | xai, shap, lime
+Data labeling | data annotation
+Bayesian methods | bayesian statistics
+Optimization | linear programming
+Mathematics for ML | linear algebra, calculus, probability
+
+# Cybersecurity
+Cybersecurity | cyber security, information security, infosec
+Network security
+Application security | appsec
+Cloud security
+Penetration testing | pentesting, pen testing, ethical hacking
+Vulnerability assessment | vulnerability scanning
+Vulnerability management
+Threat hunting
+Threat intelligence | CTI!, cyber threat intelligence
+Incident response
+Digital forensics | forensics, DFIR!
+Malware analysis
+Reverse engineering
+Security Operations Center | SOC!
+SIEM | security information and event management
+Wazuh
+Splunk Enterprise Security | splunk es
+IBM QRadar | qradar
+Microsoft Sentinel | azure sentinel
+Elastic Security
+CrowdStrike | crowdstrike falcon
+SentinelOne
+Microsoft Defender | defender for endpoint
+EDR | endpoint detection and response
+XDR
+SOAR
+IDS/IPS | IDS!, IPS!, intrusion detection
+Snort
+Suricata
+Zeek | bro
+Firewalls | firewall, firewall management
+Palo Alto Networks | palo alto
+Fortinet | fortigate
+Cisco ASA
+pfSense
+WAF | web application firewall
+Burp Suite | burp
+OWASP ZAP | ZAP!
+OWASP Top 10 | owasp
+Metasploit
+Nmap
+Wireshark
+Nessus
+OpenVAS
+Qualys
+Kali Linux | kali
+John the Ripper
+Hashcat
+Hydra
+Sqlmap
+Nikto
+Gobuster
+Volatility
+Autopsy
+YARA
+Sigma rules | sigma
+MITRE ATT&CK | mitre attack, att&ck
+Cyber Kill Chain | kill chain
+Threat modeling | stride
+Security auditing | security audit
+Risk assessment | risk analysis
+Identity and access management | iam security, access management
+Privileged access management | PAM!
+Active Directory | ldap
+Kerberos
+Single sign-on | SSO!
+Multi-factor authentication | MFA!, 2FA!
+Zero Trust | zero trust architecture
+PKI | public key infrastructure
+Cryptography | encryption
+TLS/SSL | TLS!, SSL!, https
+VPN
+IPsec
+Data loss prevention | DLP!
+Email security | phishing analysis
+Security awareness training
+Secure coding | secure software development
+SAST | static analysis
+DAST | dynamic analysis
+Software composition analysis | SCA!
+Container security
+Kubernetes security
+Secrets management
+Bug bounty
+Red teaming | red team
+Blue teaming | blue team
+Purple teaming
+CTF | capture the flag
+Log analysis
+Packet analysis
+OSINT
+Social engineering
+Web application security
+API security
+Mobile security
+IoT security
+OT security | ics security, scada security
+Compliance | regulatory compliance
+ISO 27001 | iso/iec 27001
+NIST Cybersecurity Framework | nist csf, nist
+PCI DSS | pci
+GDPR
+HIPAA
+SOC 2 | soc2
+CIS Benchmarks | cis controls
+Business continuity | BCP!
+Security policies
+Hardening | system hardening
+Patch management
+File integrity monitoring | FIM!
+AI security | llm security, prompt injection
+
+# Networking
+Networking | computer networks, computer networking
+TCP/IP | tcp, tcp ip
+DNS
+DHCP
+HTTP | http/2
+Routing and switching | routing, switching
+Subnetting | cidr
+VLAN | VLANS!
+OSPF
+BGP
+EIGRP
+MPLS
+SD-WAN
+NAT
+Cisco IOS
+Cisco Packet Tracer | packet tracer
+GNS3
+Juniper | junos
+MikroTik
+Ubiquiti
+Wireless networking | wifi, wlan
+LAN/WAN | LAN!, WAN!
+Network monitoring
+Network troubleshooting
+SNMP
+IPv6
+QoS
+Load balancers | F5!
+SDN | software defined networking
+Structured cabling
+Fiber optics
+
+# Testing and quality
+Software testing | testing, QA!
+Quality assurance
+Manual testing
+Automation testing | test automation
+Unit testing | unit tests
+Integration testing
+End-to-end testing | e2e testing, E2E!
+Performance testing | load testing, stress testing
+Regression testing
+Test-driven development | TDD!
+Behavior-driven development | BDD!
+Selenium | selenium webdriver
+Cypress
+Playwright
+Puppeteer
+Appium
+JUnit
+TestNG
+pytest
+unittest
+Jest
+Mocha
+Vitest
+Jasmine
+Karma
+Cucumber
+JMeter | apache jmeter
+k6
+Gatling
+Locust
+LoadRunner
+Postman testing | api testing
+SoapUI
+Test planning | test plans
+Test case design | test cases
+Bug tracking | defect tracking
+TestRail
+Zephyr
+Code review | code reviews
+Static code analysis
+Mocking | mocks
+Contract testing | pact
+
+# Software engineering practices
+Data structures
+Algorithms
+Object-oriented programming | OOP!, object oriented programming
+Functional programming
+Design patterns
+SOLID principles | solid
+System design
+Software architecture
+Distributed systems
+Concurrency | multithreading, multi-threading
+Parallel computing | parallel programming
+MPI
+OpenMP
+Asynchronous programming | async programming
+Agile | agile methodology
+Scrum
+Kanban
+Waterfall
+SDLC | software development life cycle
+Version control
+Code documentation | technical documentation
+API design
+Debugging
+Refactoring
+Pair programming
+Open source contribution | open source
+Low-level design
+High-level design
+Scalability
+Performance optimization
+Memory management
+Compilers
+Operating systems
+Computer architecture
+Embedded systems
+
+# Embedded and hardware
+Embedded C
+Microcontrollers
+Arduino
+Raspberry Pi
+ESP32
+STM32
+ARM Cortex | arm
+RTOS | freertos
+FPGA
+PCB design | altium, kicad
+Internet of Things | IOT!
+MQTT
+Modbus
+CAN bus | CAN!
+PLC programming | PLC!
+SCADA
+Robotics
+ROS | robot operating system
+Sensors integration | sensors
+Signal processing | DSP!
+Control systems
+Firmware development | firmware
+Circuit design
+Oscilloscope
+Soldering
+LabVIEW
+AutoCAD
+SolidWorks
+Simulink
+Proteus
+
+# Design and UX
+UI design | user interface design
+UX design | user experience design
+UI/UX | ui ux
+Figma
+Adobe XD | xd
+Sketch
+InVision
+Adobe Photoshop | photoshop
+Adobe Illustrator | illustrator
+Adobe InDesign | indesign
+Adobe After Effects | after effects
+Adobe Premiere Pro | premiere pro, premiere
+Canva
+CorelDRAW
+Blender
+Cinema 4D
+Wireframing | wireframes
+Prototyping | prototypes
+User research
+Usability testing
+Design systems | design system
+Information architecture
+Interaction design
+Visual design
+Graphic design
+Typography
+Branding | brand identity
+Motion graphics
+Video editing
+3D modeling
+Illustration
+Photography
+Persona development | personas
+Journey mapping | user journey
+Heuristic evaluation
+Material Design
+Human-computer interaction | hci
+
+# Game development
+Unity! | unity3d
+Unreal Engine | unreal, ue5
+Godot
+Game design
+Level design
+Shader programming | shaders, hlsl, glsl
+OpenGL
+Vulkan
+DirectX
+Game physics
+Multiplayer networking
+
+# Blockchain
+Blockchain
+Ethereum
+Smart contracts
+Web3 | web3.js, ethers.js
+Hardhat
+Truffle
+DeFi
+NFT
+Hyperledger
+Cryptocurrency
+
+# Product and project management
+Project management
+Product management
+Program management
+Agile project management
+Jira
+Confluence
+Trello
+Asana
+Monday.com | monday
+ClickUp
+Notion
+Microsoft Project | ms project
+PMP
+PRINCE2
+Scrum Master | csm, certified scrum master
+Product Owner | cspo
+Product roadmap | roadmapping
+Requirements gathering | requirement analysis
+Business analysis
+User stories
+Stakeholder management
+Risk management
+Budgeting | budget management
+Resource planning | resource management
+Sprint planning
+Backlog management | backlog grooming
+OKRs | OKR!
+Roadmaps
+Go-to-market strategy | GTM!
+Market research
+Competitive analysis
+Product analytics
+Vendor management
+Change management
+Process improvement | process optimization
+Lean!
+Six Sigma | lean six sigma
+Business process modeling | bpmn
+Operations management
+Supply chain management | supply chain
+Logistics
+Inventory management
+Procurement
+Quality management | qms
+
+# Business, finance and accounting
+Accounting
+Bookkeeping
+Financial analysis
+Financial modeling | financial modelling
+Financial reporting
+Budgeting and forecasting | forecasting and budgeting
+Auditing | audit
+Internal audit
+Taxation | tax
+Payroll
+Accounts payable
+Accounts receivable
+General ledger
+Reconciliation | bank reconciliation
+IFRS
+GAAP
+Cost accounting
+Management accounting
+Corporate finance
+Investment analysis
+Valuation
+Risk management (finance) | credit risk, market risk
+Banking
+Islamic banking
+Microfinance
+Fintech
+Anti-money laundering | aml, kyc
+QuickBooks
+Xero
+Tally | tally erp
+Peachtree | sage 50
+SAP FICO | sap fi, sap co
+SAP | sap erp, sap s/4hana
+Oracle ERP | oracle financials
+Microsoft Dynamics | dynamics 365
+Odoo
+ERP | erp systems
+CRM | crm systems
+Salesforce
+HubSpot
+Zoho
+Business strategy | strategy
+Business development | bizdev
+Entrepreneurship
+E-commerce | ecommerce
+Shopify
+WooCommerce
+Magento
+Daraz seller center
+Amazon seller central | amazon fba
+Dropshipping
+
+# Marketing and sales
+Digital marketing
+Search engine optimization | SEO!
+Search engine marketing | SEM!
+Google Ads | adwords
+Meta Ads | facebook ads, instagram ads
+LinkedIn Ads
+Social media marketing | SMM!
+Content marketing
+Content writing
+Copywriting
+Email marketing
+Mailchimp
+Marketing automation
+Affiliate marketing
+Influencer marketing
+Growth hacking | growth marketing
+Conversion rate optimization | cro
+Brand management
+Public relations
+Market analysis
+Google Tag Manager | gtm tags
+Semrush
+Ahrefs
+WordPress
+Webflow
+Wix
+Sales! | b2b sales, b2c sales
+Lead generation
+Cold calling
+Account management
+Customer success
+Customer service | customer support
+Negotiation
+Retail sales
+Telesales
+Key account management
+Sales forecasting
+CRM management
+
+# Office and productivity
+Microsoft Office | ms office, office 365, microsoft 365
+Microsoft Word | ms word, Word!
+Microsoft PowerPoint | powerpoint, ms powerpoint
+Microsoft Outlook | Outlook!
+Microsoft Access | ms access
+Microsoft Teams | Teams!
+SharePoint
+Google Workspace | g suite, gsuite
+Google Docs
+Data entry
+Typing | typing speed
+Documentation
+Report writing
+Technical writing
+Proofreading
+Transcription
+Translation
+Scheduling | calendar management
+Office administration | administration
+Record keeping | records management
+Minutes taking | meeting minutes
+
+# Human resources
+Human resources | HR!
+Recruitment | recruiting, talent acquisition
+Onboarding
+Employee relations
+Performance management
+Compensation and benefits
+HRIS
+Training and development | l&d
+Labour law | labor law
+Workforce planning
+Interviewing
+Payroll management
+Succession planning
+Organizational development
+
+# Soft skills
+Communication | communication skills
+Written communication
+Verbal communication
+Presentation skills | presentations, public speaking
+Teamwork | team player, collaboration
+Leadership | team leadership
+Mentoring | coaching
+Problem solving | problem-solving
+Critical thinking
+Analytical skills | analytical thinking
+Attention to detail | detail oriented, detail-oriented
+Time management
+Adaptability | flexibility
+Creativity
+Decision making
+Conflict resolution
+Emotional intelligence
+Self-motivation | self motivated, self-starter
+Work ethic
+Multitasking
+Organizational skills | organization skills
+Interpersonal skills
+Customer focus | customer orientation
+Ownership | accountability
+Continuous learning | fast learner, quick learner
+Remote collaboration | remote work
+Cross-functional collaboration | cross functional
+Research skills | research
+Teaching!
+Planning
+
+# Spoken languages
+English | english language, fluent english
+Urdu
+Punjabi
+Pashto
+Sindhi
+Arabic
+Chinese | mandarin
+German
+French
+Spanish
+Turkish
+Persian | farsi
+Japanese
+Korean
+Russian
+
+# Certifications
+AWS Certified Solutions Architect | aws solutions architect, aws saa
+AWS Certified Developer
+AWS Certified Cloud Practitioner | aws cloud practitioner
+Azure Fundamentals | az-900
+Azure Administrator | az-104
+Google Cloud Associate Cloud Engineer | ace certification
+Certified Kubernetes Administrator | cka
+Certified Kubernetes Application Developer | ckad
+CompTIA A+ | a+ certification
+CompTIA Network+ | network+
+CompTIA Security+ | security+
+CompTIA CySA+ | cysa+
+CompTIA PenTest+ | pentest+
+CEH | certified ethical hacker
+OSCP | offensive security certified professional
+OSCE
+CISSP
+CISM
+CISA
+CRISC
+GIAC | gsec, gcih, gcia
+eJPT
+CCNA
+CCNP
+CCIE
+JNCIA
+ITIL | itil v4
+PMP certification | project management professional
+CAPM
+Certified ScrumMaster
+SAFe | scaled agile
+Six Sigma Green Belt | green belt
+Six Sigma Black Belt | black belt
+TensorFlow Developer Certificate
+Oracle Certified Professional Java | ocp java, ocjp
+Microsoft Certified Data Analyst | pl-300
+Google Data Analytics Certificate
+ACCA
+CA | chartered accountant
+CFA
+CIMA
+ICMA
+CPA
+Red Hat Certified Engineer | rhce
+Red Hat Certified System Administrator | rhcsa
+Linux Professional Institute | lpic
+Splunk Core Certified User
+Wazuh certification
+Fortinet NSE | nse
+ISO 27001 Lead Auditor
+ISO 27001 Lead Implementer
+
+# Healthcare and science
+Clinical research
+Medical coding | icd-10
+Pharmacovigilance
+Laboratory skills | lab techniques
+Bioinformatics
+Biostatistics
+Epidemiology
+Public health
+Patient care
+Electronic health records | ehr, emr
+Medical writing
+Molecular biology
+Genomics
+Chemistry
+GIS | arcgis, qgis
+Remote sensing
+Environmental science
+
+# Education
+Lesson planning
+Curriculum development
+Classroom management
+E-learning | online teaching
+Learning management systems | moodle
+Instructional design
+Tutoring
+Student counseling
+Assessment design
+Educational technology | edtech
+
+# Engineering (other)
+Civil engineering
+Structural analysis
+ETABS
+SAP2000
+Revit
+BIM
+Mechanical engineering
+HVAC
+ANSYS
+Finite element analysis | FEA!
+Electrical engineering
+Power systems
+MATLAB Simulink
+PLC and SCADA
+Renewable energy | solar energy
+Quality control | qc
+Health and safety | hse, occupational safety
+Lean manufacturing
+Production planning
+Maintenance management
+Six Sigma tools
+Technical drawing
+Surveying
+Project estimation | cost estimation
+Construction management
