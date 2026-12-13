@@ -82,7 +82,9 @@ def parse_jd(text: str, taxonomy: Taxonomy) -> JobDescription:
     section = "general"
     saw_heading = False
     seen: dict[tuple, Requirement] = {}
-    for line in text.splitlines():
+    # sentences, so "We need Python. Kafka would be great." keeps Python required
+    pieces = [p for line in text.splitlines() for p in re.split(r"(?<=[.!?;])\s+(?=[A-Z])", line)]
+    for line in pieces:
         stripped = line.strip().rstrip(":")
         if not stripped:
             continue

@@ -69,6 +69,8 @@ def read_pdf(path: str) -> str:
 
 
 def extract(path: str) -> str:
+    if not os.path.isfile(path):
+        raise ExtractError(f"file not found: {path}")
     ext = os.path.splitext(path)[1].lower()
     if ext in (".txt", ".md"):
         text = read_text_file(path)
