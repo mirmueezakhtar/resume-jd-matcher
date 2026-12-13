@@ -235,7 +235,7 @@ Firestore
 HBase
 Apache Hive | Hive!
 Presto | trino
-Database design | data modeling, data modelling
+Database design | data modeling, data modelling, schema design, database schema, database schemas, designed schemas
 Normalization | database normalization
 Indexing | database indexing
 Query optimization | query tuning, sql tuning

@@ -7,7 +7,7 @@ Backend developer with 4 years of experience building payment APIs in Python.
 EXPERIENCE
 Senior Software Engineer, PayLink (fintech) - Jan 2023 - Present
 - Built REST APIs with FastAPI and Django REST Framework serving 2M requests a day
-- Designed PostgreSQL schemas, wrote SQL migrations and tuned slow queries
+- Designed PostgreSQL database schemas, wrote SQL migrations and tuned slow queries
 - Moved deployments to Docker and GitHub Actions, cut release time from 2 hours to 15 minutes
 - Background jobs with Celery and Redis; wallet integration with JazzCash and Easypaisa
 

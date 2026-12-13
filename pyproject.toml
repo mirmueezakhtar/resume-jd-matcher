@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "resume-jd-matcher"
+version = "1.0.0"
+description = "Rank a folder of resumes against a job description with a 1100+ skill taxonomy, TF-IDF/BM25 and experience matching"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mir Mueez Akhtar" }]
+keywords = ["resume", "cv", "recruitment", "ats", "job description", "skills", "bm25", "tf-idf", "hr"]
+
+[project.optional-dependencies]
+pdf = ["pypdf>=4"]
+
+[project.urls]
+Homepage = "https://github.com/mirmueezakhtar/resume-jd-matcher"
+
+[project.scripts]
+resume-jd-matcher = "resume_jd_matcher.cli:run"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+resume_jd_matcher = ["data/*.txt"]
